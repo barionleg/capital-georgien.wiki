@@ -11,3 +11,27 @@ Self keyboard scrift are already made, with little misstakes, but it works well,
 
 
 20261022 PARIS 🇫🇷
+
+___
+___
+
+
+# QWERTY Მასებისათვის Შევქმენი Დღეს 
+
+ka-GE_QWERTY normal view
+
+<img width="792" height="343" alt="ka-GE_QWERTY" src="https://github.com/user-attachments/assets/b261143b-e42c-4186-b896-37697332adbb" />
+
+ka-GE_QWERTY_Shft_capital_letters
+
+<img width="792" height="343" alt="ka-GE_QWERTY_Shft_capital_letters" src="https://github.com/user-attachments/assets/b486bd44-bb80-496b-8477-d48b2bfbf9e4" />
+
+ka-GE_QWERTY_AltGr small letters
+
+<img width="792" height="343" alt="ka-GE_QWERTY_AltGr" src="https://github.com/user-attachments/assets/cd2edf07-7693-42e6-bbdb-7723ee3063da" />
+
+ka-GE_QWERTY_shift_AltGr capital letters
+
+<img width="792" height="343" alt="ka-GE_QWERTY_Shft_AltGr_capital_letters" src="https://github.com/user-attachments/assets/78340ce7-71c6-4c04-a841-a14a15d9af15" />
+
+
